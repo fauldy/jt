@@ -215,9 +215,16 @@ details.fold[open]>summary{border-bottom:1px solid var(--border);background:var(
 .scrollx{overflow-x:auto}
 
 /* phrases */
-.ph{padding:10px 0;border-bottom:1px solid var(--border)}
+.ph{padding:10px 0;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:12px}
+.ph .phtx{flex:1;min-width:0}
+.say{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;cursor:pointer;padding:0}
+.say svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.say svg path:first-child{fill:currentColor}
+.say.on{background:var(--accent);color:var(--accent-ink)}
+.bigsay{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap;justify-content:center}
 .ph:last-child{border-bottom:0}
 .ph .rm{font-weight:700}
+.ph .say-it{color:var(--accent);font-size:.9rem;font-weight:600}
 .ph .jp{font-size:1.2rem;margin-top:2px;font-family:"Noto Sans JP","Hiragino Sans",sans-serif}
 .ph .en{color:var(--muted);font-size:.85rem}
 
