@@ -41,6 +41,8 @@ function applySetupCode(txt){
   localStorage.setItem("jt:private", JSON.stringify(priv));
   const checks = {...get("checks", {}), ...(o.checks||{}), "todo:td-setup":1};
   localStorage.setItem("jt:checks", JSON.stringify(checks));
+  if(o.went) localStorage.setItem("jt:went", JSON.stringify({...get("went", {}), ...o.went}));
+  if(o.notes) localStorage.setItem("jt:notes", JSON.stringify({...get("notes", {}), ...o.notes}));
 }
 
 async function start(raw){

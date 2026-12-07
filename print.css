@@ -88,3 +88,4 @@ tr.total td{font-weight:700;border-top:1.5px solid var(--ink);border-bottom:0}
 .maplabel{fill:var(--ink);font-family:var(--sans);font-weight:700;font-size:19px}
 .mapsea{fill:var(--muted);font-family:var(--serif);font-style:italic;font-size:19px;opacity:.65}
 .pinnum{fill:#fff;font-family:var(--mono);font-weight:600;font-size:14px;text-anchor:middle}
+.went{color:#2f6b3a;font-weight:700}
