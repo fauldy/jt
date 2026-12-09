@@ -311,3 +311,15 @@ a.plain{color:inherit;text-decoration:none}
 .fc-ph{color:var(--accent);font-weight:600;margin-top:4px}
 .fc-en{color:var(--muted);font-size:.9rem;margin-top:10px}
 .fc-nav{justify-content:center}
+
+/* sleep */
+.sleeprow{display:flex;gap:10px;margin:0 0 8px}
+.sleeprow span{flex:1;background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:8px 10px;font-family:var(--mono);font-weight:600;font-size:1rem}
+.sleeprow small{display:block;font-family:var(--sans);font-weight:400;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+.sleepcard p{margin:0}
+.sleepsched time .tok{display:block;font-weight:400;font-size:.72rem;opacity:.7}
+.sleeptbl{width:100%;border-collapse:collapse;font-size:.92rem}
+.sleeptbl th{text-align:left;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;opacity:.7;padding:10px 16px 4px}
+.sleeptbl td{padding:8px 16px 2px;white-space:nowrap}
+.sleeptbl tr.nt td{white-space:normal;font-size:.82rem;opacity:.8;padding:0 16px 10px;border-bottom:1px solid var(--border)}
+.sleeptbl tr.on td{background:color-mix(in srgb,var(--accent2) 14%,transparent)}
