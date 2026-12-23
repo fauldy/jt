@@ -1,5 +1,5 @@
 /* Offline cache. build.py stamps VERSION in dist/sw.js on every build. */
-const VERSION = "de526c7c44a0";
+const VERSION = "8d2dd60f7a9a";
 const CACHE = "jt-" + VERSION;
 const FILES = [
   "./", "index.html", "app.css", "boot.js", "data.enc", "key.json", "print.html", "print.css",
